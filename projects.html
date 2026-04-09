@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/Logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Austin | Projects Completed</title>
+  <meta name="description" content="Browse Austin's completed projects — videos, posters, and AI-generated videos." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@400..800&display=swap"
+    rel="stylesheet">
+
+  <!-- Material Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/style.css">
+  <link rel="stylesheet" href="/src/projects.css">
+  <link rel="stylesheet" href="/src/chatbot.css">
+</head>
+
+<body>
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="cursor">
+    <span class="cursor-text">VIEW</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">austin.dev</a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/#about" class="nav-link">About</a>
+        <a href="/#services" class="nav-link">Services</a>
+        <a href="/#portfolio" class="nav-link active">Portfolio</a>
+      </div>
+
+      <a href="/#contact" class="nav-cta">Contact</a>
+
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Projects Page -->
+  <section class="projects-page">
+
+    <!-- Page Header -->
+    <div class="projects-header reveal">
+      <a href="/" class="back-link">
+        <span class="material-symbols-outlined">arrow_back</span>
+        Back to Home
+      </a>
+      <h1 class="projects-page-title">Selected <span class="accent">Works</span></h1>
+      <p class="projects-page-sub">A curated collection of work across video production, graphic design, and AI-powered
+        content creation.</p>
+    </div>
+
+    <!-- Horizontal Category Tabs -->
+    <nav class="projects-tabs reveal">
+      <button class="tab-item active" data-category="videos">
+        <span class="material-symbols-outlined tab-icon">videocam</span>
+        <span class="tab-label">Videos</span>
+      </button>
+      <button class="tab-item" data-category="posters">
+        <span class="material-symbols-outlined tab-icon">imagesmode</span>
+        <span class="tab-label">Posters</span>
+      </button>
+      <button class="tab-item" data-category="ai-videos">
+        <span class="material-symbols-outlined tab-icon">auto_awesome</span>
+        <span class="tab-label">AI Videos</span>
+      </button>
+      <button class="tab-item" data-category="web">
+        <span class="material-symbols-outlined tab-icon">auto_awesome</span>
+        <span class="tab-label">Web development</span>
+      </button>
+    </nav>
+
+    <!-- Content Area -->
+    <div class="projects-content">
+
+      <!-- Videos Section -->
+      <!-- HOW TO ADD A VIDEO:
+           • YouTube  → paste the full URL e.g. https://www.youtube.com/watch?v=dQw4w9WgXcQ
+           • Instagram → paste the post/reel URL e.g. https://www.instagram.com/reel/ABC123/
+           Leave data-src empty or remove it to keep the placeholder icon. -->
+      <div class="category-panel active" id="panel-videos">
+        <div class="category-header">
+          <h2 class="category-title">Videos</h2>
+        </div>
+        <div class="projects-grid">
+
+          <!-- VIDEO 1: paste YouTube / Instagram URL in data-src -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="AfterMovie">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/yJq5Ust649M?si=sAoHy8TqPEu5Wic3">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 2 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="AfterMovie">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/YcaAmpUXaqk?si=aktRArnyJDTmQ1qR">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 3 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="AfterMovie">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/kTOGzLqLYgw?si=m6s3qlxO5p9FNuE-">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 4 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Ad campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/67DsDfWcqAI">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 5 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Ad campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/QJrwm0UXFL8">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 6 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Ad campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/XSWd8x_hqlU?feature=share">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 7 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Podcast">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/Fzq2GAIPliU?si=ET7PhXoN8J8-gwRu">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 8 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Podcast">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/MdYsq6nj6OM?si=XmU7Z-kQUNqWw2QB">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 9 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="BTS">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/FCzAGGXbETw?si=nQ0yVhjA8V8fDnBD">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 10 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Informative">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/G7JcjKGrV0U?si=jnLaGAiTY7-o5SEi">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 11 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Promo">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/k_asJMRZ5TA?si=mT1qy0FNCh5O9j_r">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 12 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Promo">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/cqZNHw8Vk6s?si=g3bU6PNmgstpcuix">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 13 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/AMmFukaaygE?si=Xfa83Cu1fIIxqEu8">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 14 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Launch video">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/MFQvLPtvNjI?si=P5MB0p9DT3dotliT">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 15 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/3Oe_R10O-Dg?si=kbpYZOQGdU0LrB8Z">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 16 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Achievement Video">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/EoVz0Bp0c4Y?si=fVWXaxCE0gQYStDt">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 17 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap"
+                data-src="https://www.instagram.com/reel/DRMrNp0iefe/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 18 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap"
+                data-src="https://www.instagram.com/reel/DF-kPRmpgLS/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 19 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event AfterMovie">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap"
+                data-src="https://www.instagram.com/reel/DF26COuS5SC/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 20 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap"
+                data-src="https://www.instagram.com/reel/DFWvqkmyuie/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- VIDEO 21 -->
+          <div class="proj-card" data-cursor="true" data-category="videos" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/Yl_AppDL1bA?si=OglbawxpvRUpXH-s">
+                <div class="proj-thumb-placeholder"><span class="material-symbols-outlined">play_circle</span></div>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- Posters Section -->
+      <!-- HOW TO ADD A POSTER:
+           • data-src can be a local path  e.g.  data-src="/images/my-poster.jpg"
+           • or a direct image URL         e.g.  data-src="https://i.imgur.com/abc.jpg"
+           Leave data-src empty to keep the placeholder. -->
+      <div class="category-panel" id="panel-posters">
+        <div class="category-header">
+          <h2 class="category-title">Posters</h2>
+        </div>
+        <div class="projects-grid projects-grid-posters">
+
+          <!-- POSTER 1: paste image path or URL in data-src -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/foam party.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 2 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/concert.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 3 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Achievement poster">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/KIRF 4.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 4 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="New Year Poster">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/new yr 1.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 5 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Event Campaign">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/laq'25.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 6 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Social Media ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/ads.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 7 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Magazine Cover">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/1.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 8 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Magazine Cover">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/2.jpeg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 9 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Achievement poster">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/auto.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 10 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/CS.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 11 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/eng.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 12 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/fs.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 13 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/HM.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 14 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Invitation">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/invi.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 15 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Event campaign">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/16.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 16 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/mba.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 17 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/msw.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 18 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/new.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 19 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Admission ad">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/nimit.jpg">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- POSTER 20 -->
+          <div class="proj-card" data-cursor="true" data-category="posters" data-title="Special Day">
+            <div class="proj-thumb">
+              <div class="proj-img-wrap" data-src="/Posters/onam.png">
+                <div class="proj-thumb-placeholder poster-placeholder"><span
+                    class="material-symbols-outlined">image</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- AI Videos Section -->
+      <!-- HOW TO ADD AN AI VIDEO:
+           • YouTube  → https://www.youtube.com/watch?v=VIDEO_ID
+           • Instagram → https://www.instagram.com/reel/REEL_ID/
+           Paste the URL into data-src="" of the matching card. -->
+      <div class="category-panel" id="panel-ai-videos">
+        <div class="category-header">
+          <h2 class="category-title">AI Videos</h2>
+        </div>
+        <div class="projects-grid">
+
+          <!-- AI VIDEO 1 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Product ad">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/AvGuhUPepvY">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI VIDEO 2 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Product ad">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/9J5pJNH4Qzs">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI VIDEO 3 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Special day">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/VJrLQ2rb1BU">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI VIDEO 4 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Product ad">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/RRaqROB3OWg">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI VIDEO 5 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Event campaign">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtube.com/shorts/DuPWx8jhLB8">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI VIDEO 6 -->
+          <div class="proj-card" data-cursor="true" data-category="ai-videos" data-title="Informative ad">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap" data-src="https://youtu.be/g6sSwdWBq-g">
+                <div class="proj-thumb-placeholder ai-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Web Development Section -->
+      <div class="category-panel" id="panel-web">
+        <div class="category-header">
+          <h2 class="category-title">Web Development</h2>
+        </div>
+        <div class="projects-grid">
+
+          <!-- WEB 1: paste your live site URL in data-src -->
+          <div class="proj-card" data-cursor="true" data-category="web" data-title="FromZero">
+            <div class="proj-thumb">
+              <div class="proj-embed-wrap"
+                data-src="https://drive.google.com/file/d/1ThKFUpGnLPwKGNxlkzYrpe8ZyrsMTvLa/view?usp=sharing">
+                <div class="proj-thumb-placeholder web-placeholder"><span
+                    class="material-symbols-outlined">auto_awesome</span></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner reveal">
+      <div class="footer-brand">
+        <span class="nav-logo">AUSTIN</span>
+        <p class="footer-copy">&copy; 2026 Austin Pinesh. All rights reserved.</p>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4 class="footer-heading">SOCIAL</h4>
+          <a href="https://www.linkedin.com/in/austinpinesh?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+            class="nav-link">LinkedIn</a>
+          <a href="https://github.com/Austinpinesh" class="nav-link">GitHub</a>
+          <a href="https://www.instagram.com/au.s.t.in.__/" class="nav-link">Instagram</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">STUDIO</h4>
+          <a href="/#portfolio" class="nav-link">Projects</a>
+          <a href="/#services" class="nav-link">Services</a>
+          <a href="/#about" class="nav-link">About</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image Modal -->
+  <div class="image-modal" id="imageModal">
+    <span class="modal-close" id="modalClose">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <script type="module" src="/src/projects.js"></script>
+
+  <!-- Media Embed Helper -->
+  <script>
+    (function () {
+
+      /* ── YouTube / Instagram / GDrive URL → embed URL ──────────────────── */
+      function toEmbedUrl(raw) {
+        if (!raw) return null;
+        const url = raw.trim();
+        const ytShort = url.match(/youtu\.be\/([\w-]+)/);
+        if (ytShort) return 'https://www.youtube.com/embed/' + ytShort[1];
+        const ytLong = url.match(/youtube\.com\/(?:watch\?v=|shorts\/)([\w-]+)/);
+        if (ytLong) return 'https://www.youtube.com/embed/' + ytLong[1];
+        const ig = url.match(/instagram\.com\/(p|reel|tv)\/([\w-]+)/);
+        if (ig) return 'https://www.instagram.com/' + ig[1] + '/' + ig[2] + '/embed/';
+        const drive = url.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+        if (drive) return 'https://drive.google.com/file/d/' + drive[1] + '/preview';
+        return null;
+      }
+
+      /* ── Build video iframe ─────────────────────────────────────────────── */
+      function buildIframe(embedUrl, isInstagram) {
+        const iframe = document.createElement('iframe');
+        iframe.src = embedUrl;
+        iframe.loading = 'lazy';
+        iframe.allowFullscreen = true;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.style.cssText = isInstagram
+          ? 'width:100%;max-width:360px;min-height:480px;border:none;border-radius:12px;display:block;margin:0 auto;'
+          : 'width:100%;height:100%;border:none;border-radius:12px;display:block;';
+        return iframe;
+      }
+
+      /* ── Inject video iframes ───────────────────────────────────────────── */
+      document.querySelectorAll('.proj-embed-wrap[data-src]').forEach(function (wrap) {
+        const raw = wrap.getAttribute('data-src');
+        const embedUrl = toEmbedUrl(raw);
+        if (!embedUrl) return;
+        const isInstagram = raw.includes('instagram.com');
+        wrap.innerHTML = '';
+        wrap.style.cssText = isInstagram
+          ? 'display:flex;align-items:center;justify-content:center;background:#000;border-radius:12px;overflow:hidden;'
+          : 'position:relative;width:100%;height:100%;';
+        wrap.appendChild(buildIframe(embedUrl, isInstagram));
+      });
+
+      /* ── Inject poster images ───────────────────────────────────────────── */
+      document.querySelectorAll('.proj-img-wrap[data-src]').forEach(function (wrap) {
+        const src = wrap.getAttribute('data-src').trim();
+        if (!src) return; // no path set — keep placeholder
+        const img = document.createElement('img');
+        img.src = src;
+        img.alt = wrap.closest('.proj-card')?.dataset.title || 'poster';
+        img.loading = 'lazy';
+        img.style.cssText = 'width:100%;height:100%;object-fit:cover;border-radius:12px;display:block;cursor:pointer;';
+        wrap.innerHTML = '';
+        wrap.appendChild(img);
+
+        // Click to open modal
+        img.addEventListener('click', function () {
+          const modal = document.getElementById('imageModal');
+          const modalImg = document.getElementById('modalImage');
+          modalImg.src = this.src;
+          modal.classList.add('show');
+        });
+      });
+
+      /* ── Image Modal Logic ──────────────────────────────────────────────── */
+      const modal = document.getElementById('imageModal');
+      const closeBtn = document.getElementById('modalClose');
+      if (modal && closeBtn) {
+        closeBtn.addEventListener('click', function () {
+          modal.classList.remove('show');
+        });
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) {
+            modal.classList.remove('show');
+          }
+        });
+      }
+
+    })();
+  </script>
+
+  <script src="/src/chatbot.js">
+  </script>
+</body>
+
+</html>
