@@ -9,7 +9,7 @@ A personal portfolio website showcasing projects, services, and experience — b
 ## 🚀 Live Preview
 
 <!-- Replace with your deployed URL when available -->
-> 🔗 _Coming soon / [your-deployed-url.com](https://your-deployed-url.com)_
+> 🔗 https://austin-portfolio-phi.vercel.app/
 
 ---
 
